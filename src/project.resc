@@ -1,0 +1,7 @@
+using sysbus
+mach create
+
+machine LoadPlatformDescription @platforms/cpus/stm32f4.repl
+
+# Set correct memory mapping
+sysbus LoadELF "build/firmware.elf" sysbus.cpu
